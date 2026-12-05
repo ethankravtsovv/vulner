@@ -1,0 +1,7 @@
+# scan / run output
+run*/
+*.zip
+*.tar.gz
+*.log
+password.lst
+users.lst
